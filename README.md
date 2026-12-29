@@ -14,11 +14,11 @@ But let me be fr rn this extension is <u>GOATED</u>
 
 #### Bug-Fix :
 
-Fixed a bug where AniList entries that are marked as "Rewatching" would be marked as "Watching" when syncing with MAL/MyAnimeList - **I don't know if this happens with other Providers nor the vice versa of this situation, because I haven't tested them :p**
+Fixed a bug where AniList entries that are marked as "Rewatching" would be marked as "Watching" when syncing with MAL/MyAnimeList - **I don't know if this happens with other Providers nor the vice versa of this situation, because I haven't tested them :p** (Modified: **2026-12-18**)
 
 #### New-Feature :
 
-Added a feature to Ignore certain Entries to prevent them from syncing with the Mirrored List
+Added a feature to Ignore certain Entries to prevent them from syncing with the Mirrored List (Modified: **2026-12-18**)
 
 ![Feature-Ignore UI preview-1](assets/assets/FT-Ignore-Screenshot-1.png)
 ![Feature-Ignore UI preview-2](assets/assets/FT-Ignore-Screenshot-2.png)
@@ -30,3 +30,9 @@ This is their [Discord](https://discord.com/invite/cTH4yaw) server.
 The original Github [Repo](https://github.com/MALSync/MALSync)
 
 You have money and want to help but can't code? [Donations](https://github.com/MALSync/MALSync/wiki/Donations)
+
+## License
+
+MAL-FORKSync is licensed under [GPL-3.0-only](./LICENSE). The original project is [MAL-Sync](https://github.com/MALSync/MALSync), originally authored by `lolamtisch@gmail.com`. This repository, [Marf4h/MAL-FORKSync](https://github.com/Marf4h/MAL-FORKSync), hosts the Corresponding Source for releases of this fork.
+
+This program is distributed **WITHOUT ANY WARRANTY**. License and compliance information updated: **2026-12-29**.

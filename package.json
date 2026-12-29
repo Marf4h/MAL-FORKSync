@@ -1,9 +1,9 @@
 {
   "name": "MALSync",
-  "productName": "MAL-Sync",
+  "productName": "MAL-FORKSync",
   "author": "lolamtisch@gmail.com",
   "license": "GPL-3.0-only",
-  "repository": "github:MALSync/MALSync",
+  "repository": "github:Marf4h/MAL-FORKSync",
   "version": "0.13.0",
   "description": "Integrates MyAnimeList/AniList/Kitsu/Simkl/Shikimori/MangaBaka into various sites, with auto episode tracking.",
   "engines": {

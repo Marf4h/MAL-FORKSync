@@ -46,14 +46,14 @@ const generateResources = () => {
 
 const metadata = {
   name: package['productName'],
-  namespace: 'https://greasyfork.org/users/92233',
+  namespace: 'https://github.com/Marf4h/MAL-FORKSync',
   description: package['description'],
   version: package['version'],
   author: package['author'],
-  license: 'GPL-3.0',
-  iconURL: 'https://raw.githubusercontent.com/MALSync/MALSync/master/assets/icons/icon128.png',
-  downloadURL: 'https://github.com/MALSync/MALSync/releases/latest/download/malsync.user.js',
-  updateURL: 'https://github.com/MALSync/MALSync/releases/latest/download/malsync.user.js',
+  license: 'GPL-3.0-only',
+  iconURL: 'https://raw.githubusercontent.com/Marf4h/MAL-FORKSync/master/assets/icons/icon128.png',
+  downloadURL: 'https://github.com/Marf4h/MAL-FORKSync/releases/latest/download/malsync.user.js',
+  updateURL: 'https://github.com/Marf4h/MAL-FORKSync/releases/latest/download/malsync.user.js',
   grant: [
     'GM_xmlhttpRequest',
     'GM_getValue',
@@ -210,7 +210,7 @@ module.exports = {
         terserOptions: {
           output: {
             beautify: true,
-            comments: false,
+            comments: /@license|@preserve|\(c\)|copyright|^!/i,
           },
           mangle: false,
           compress: true,

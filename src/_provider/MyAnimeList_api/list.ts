@@ -1,3 +1,4 @@
+// Modified by Marf4h (MAL-FORKSync) on 2026-12-18; GPL-3.0-only.
 import { ListAbstract, listElement } from '../listAbstract';
 import { buildProviderUrl } from '../../utils/slugs';
 import * as helper from './helper';

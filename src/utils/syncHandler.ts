@@ -1,3 +1,4 @@
+// Modified by Marf4h (MAL-FORKSync) on 2026-12-18; GPL-3.0-only.
 import { Single as MalSingle } from '../_provider/MyAnimeList_hybrid/single';
 import { Single as AniListSingle } from '../_provider/AniList/single';
 import { Single as KitsuSingle } from '../_provider/Kitsu/single';

@@ -345,6 +345,7 @@
 </template>
 
 <script lang="ts" setup>
+// Modified by Marf4h (MAL-FORKSync) on 2026-12-18; GPL-3.0-only.
 import { computed, reactive, ref } from 'vue';
 import * as sync from '../../../utils/syncHandler';
 import { getStatusText } from '../../../utils/general';

@@ -138,7 +138,7 @@ const generateManifest = () => {
     default_locale: 'en',
     browser_specific_settings: {
       gecko: {
-        id: '{ceb9801e-aa0c-4bc6-a6b0-9494f3164cc7}',
+        id: 'mal-forksync@marf4h.github.io',
       },
     },
     background: appTarget === 'firefox' ?
@@ -324,6 +324,24 @@ mkdirp(path.join(__dirname, '../dist/webextension')).then(err => {
   extra.copy(
     path.join(__dirname, '../assets/'),
     path.join(__dirname, '../dist/webextension/'),
+    {
+      filter: sourcePath =>
+        ![
+          'FT-Ignore-Screenshot-1.png',
+          'FT-Ignore-Screenshot-2.png',
+        ].includes(path.basename(sourcePath)),
+    },
+    err => {
+      if (err) {
+        console.error(err);
+        process.exit(1);
+      }
+    },
+  );
+
+  extra.copy(
+    path.join(__dirname, '../LICENSE'),
+    path.join(__dirname, '../dist/webextension/LICENSE'),
     err => {
       if (err) {
         console.error(err);
